@@ -1,0 +1,25 @@
+{
+  "name": "africa-free-routing-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo clothing store showcasing Mavapay Bitcoin payment flows",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^13.4.19",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.57",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^13.4.19",
+    "typescript": "^5.6.3"
+  }
+}
